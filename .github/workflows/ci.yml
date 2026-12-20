@@ -1,0 +1,10 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container: fedora:rawhide
+    steps:
+      - uses: actions/checkout@v4
+      - run: dnf -y install python3 gcc nettle-devel
+      - run: python3 -m unittest discover -s tests -v

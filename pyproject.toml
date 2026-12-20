@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smech-nettle-translator"
+version = "0.1.0"
+description = "Compatibility headers that let code written for the nettle 3 API build against nettle 4"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Smech", email = "smech@smech.xyz" }]
+
+[project.scripts]
+smech-nettle-translator = "smech_nettle_translator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

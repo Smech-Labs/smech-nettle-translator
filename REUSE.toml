@@ -1,0 +1,9 @@
+version = 1
+SPDX-PackageName = "smech-nettle-translator"
+SPDX-PackageSupplier = "Smech <smech@smech.xyz>"
+
+[[annotations]]
+path = ["README.md", "pyproject.toml", "REUSE.toml", ".gitignore", "LICENSE", "CHANGELOG.md", ".github/**", "packaging/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Smech <smech@smech.xyz>"
+SPDX-License-Identifier = "MIT"
